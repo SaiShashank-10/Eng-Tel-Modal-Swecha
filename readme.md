@@ -14,7 +14,7 @@ This project provides a simple web application for translating English text into
 ## Screenshots
 
 <img src="./sc/Screenshot 2025-08-10 015033.png">
-<img src=".//sc/Screenshot 2025-08-10 015105.png">
+<img src="./sc/Screenshot 2025-08-10 015105.png">
 
 
 ## ⚙️ How It Works
