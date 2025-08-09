@@ -31,7 +31,7 @@ The core of this project is the `SaiShashankv10/telugu-translator-final-version`
 1.  Navigate to the deployed application on **[Hugging Face Spaces](https://huggingface.co/spaces/SaiShashankv10/telugu-translator-final-version)**.
 2.  Enter the English text you want to translate in the input box.
 3.  Click the "Translate" button.
-4.  The Telugu translation will appear in the output box below.
+4.  The Telugu translation will appear in the output box below..
 
 ## 🛠️ Local Setup and Installation
 
