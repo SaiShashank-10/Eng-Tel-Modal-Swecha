@@ -13,7 +13,7 @@ This project provides a simple web application for translating English text into
 
 ## Screenshots
 
-<img src="./sc/Screenshot 2025-08-10 015033.png" width="50%">  <img src="./sc/Screenshot 2025-08-10 015105.png" width="50%">
+<img src="./sc/Screenshot 2025-08-10 015033.png">  <img src="./sc/Screenshot 2025-08-10 015105.png">
 
 
 
