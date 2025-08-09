@@ -9,5 +9,4 @@ mbart-en-te-checkpoints/
 
 # IDE and OS-specific files
 .idea/
-.vscode/
 .DS_Store
