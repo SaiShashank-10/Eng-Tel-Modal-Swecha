@@ -13,8 +13,8 @@ This project provides a simple web application for translating English text into
 
 ## Screenshots
 
-![Screenshot 1](https://via.placeholder.com/400x300.png?text=Screenshot+1)
-![Screenshot 2](https://via.placeholder.com/400x300.png?text=Screenshot+2)
+![Screenshot 1](.//sc/Screenshot%202025-08-10%20015033.png)
+![Screenshot 2](.//sc/Screenshot%202025-08-10%20015105.png)
 
 ## ⚙️ How It Works
 
