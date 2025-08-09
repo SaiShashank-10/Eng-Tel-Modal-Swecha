@@ -11,6 +11,11 @@ This project provides a simple web application for translating English text into
 - **Custom Fine-Tuning**: The model has been fine-tuned on a custom dataset for improved Telugu translation.
 - **Easy-to-Use Interface**: Simple and intuitive web interface built with Streamlit.
 
+## Screenshots
+
+![Screenshot 1](https://via.placeholder.com/400x300.png?text=Screenshot+1)
+![Screenshot 2](https://via.placeholder.com/400x300.png?text=Screenshot+2)
+
 ## ⚙️ How It Works
 
 The application uses a two-step process:
@@ -18,7 +23,7 @@ The application uses a two-step process:
 1.  **Tokenization**: The input English text is converted into tokens using a `SentencePiece` model.
 2.  **Translation**: These tokens are fed into the fine-tuned mBART model, which generates the corresponding Telugu translation.
 
-The core of this project is the `SaiShashanky10/telugu-translator-final-version` model, which is hosted on the Huggeing Face Hub.
+The core of this project is the `SaiShashankv10/telugu-translator-final-version` model, which is hosted on the Huggeing Face Hub.
 
 ## 💻 How to Use the App
 
