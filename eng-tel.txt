@@ -1,0 +1,635 @@
+en: Hello, how are you?
+te: హలో, మీరు ఎలా ఉన్నారు?
+
+en: I am learning Telugu.
+te: నేను తెలుగు నేర్చుకుంటున్నాను.
+
+en: My name is Shashank.
+te: నా పేరు శశాంక్.
+
+en: I live in Hyderabad.
+te: నేను హైదరాబాద్‌లో నివసిస్తున్నాను.
+
+en: This is my friend.
+te: ఇది నా స్నేహితుడు.
+
+en: What are you doing?
+te: మీరు ఏమి చేస్తున్నారు?
+
+en: I like to read books.
+te: నాకు పుస్తకాలు చదవడం ఇష్టం.
+
+en: Today is a sunny day.
+te: ఈ రోజు ఎండగా ఉంది.
+
+en: I am very hungry.
+te: నాకు చాలా ఆకలిగా ఉంది.
+
+en: Can you help me?
+te: మీరు నాకు సహాయం చేయగలరా?
+
+en: Where is the bus stop?
+te: బస్ స్టాప్ ఎక్కడ ఉంది?
+
+en: I am going to college.
+te: నేను కళాశాలకి వెళ్తున్నాను.
+
+en: Do you speak English?
+te: మీరు ఇంగ్లీష్ మాట్లాడగలరా?
+
+en: The weather is nice today.
+te: ఈరోజు వాతావరణం బాగుంది.
+
+en: Please come in.
+te: దయచేసి లోపలకి రండి.
+
+en: What is the time?
+te: సమయం ఏమిటి?
+
+en: I am watching a movie.
+te: నేను సినిమా చూస్తున్నాను.
+
+en: This food is delicious.
+te: ఈ భోజనం రుచిగా ఉంది.
+
+en: I don’t understand.
+te: నాకు అర్థం కావడం లేదు.
+
+en: I have a question.
+te: నాకు ఒక ప్రశ్న ఉంది.
+
+en: What is your phone number?
+te: మీ ఫోన్ నంబర్ ఏమిటి?
+
+en: I will call you later.
+te: నేను తర్వాత మీకు కాల్ చేస్తాను.
+
+en: Have a nice day!
+te: మీకు మంచి రోజు కావాలి!
+
+en: I am tired today.
+te: నేను ఈరోజు అలసిపోయాను.
+
+en: She is my sister.
+te: ఆమె నా సోదరి.
+
+en: He is a good person.
+te: అతను మంచి వ్యక్తి.
+
+en: Let’s go to the park.
+te: మనం పార్క్‌కి వెళ్లుదాం.
+
+en: Close the door, please.
+te: దయచేసి తలుపు మూసేయండి.
+
+en: I like to listen to music.
+te: నాకు సంగీతం వినడం ఇష్టం.
+
+en: This is my favorite song.
+te: ఇది నా ఇష్టమైన పాట.
+
+en: Where is the nearest restaurant?
+te: దగ్గరలో రెస్టారెంట్ ఎక్కడ ఉంది?
+
+en: Can I have the menu, please?
+te: దయచేసి మెనూ ఇస్తారా?
+
+en: This is very tasty.
+te: ఇది చాలా రుచిగా ఉంది.
+
+en: I would like to order a coffee.
+te: నేను కాఫీ ఆర్డర్ చేయాలనుకుంటున్నాను.
+
+en: How much is this?
+te: దీని ధర ఎంత?
+
+en: I am just looking.
+te: నేను కేవలం చూస్తున్నాను.
+
+en: Do you have this in a different color?
+te: ఇది వేరే రంగులో ఉందా?
+
+en: I will take this one.
+te: నేను ఇది తీసుకుంటాను.
+
+en: Can I pay by card?
+te: నేను కార్డుతో చెల్లించవచ్చా?
+
+en: What time do you open?
+te: మీరు ఏ సమయానికి తెరుస్తారు?
+
+en: What time do you close?
+te: మీరు ఏ సమయానికి మూసివేస్తారు?
+
+en: I am feeling sick.
+te: నాకు అనారోగ్యంగా ఉంది.
+
+en: I need to see a doctor.
+te: నేను డాక్టర్‌ను కలవాలి.
+
+en: My head hurts.
+te: నా తల నొప్పిగా ఉంది.
+
+en: I think I have a fever.
+te: నాకు జ్వరం వచ్చినట్లు అనిపిస్తుంది.
+
+en: Are you feeling better?
+te: మీరు ఇప్పుడు బాగున్నారా?
+
+en: Get well soon.
+te: త్వరగా కోలుకోండి.
+
+en: What is your job?
+te: మీ ఉద్యోగం ఏమిటి?
+
+en: I work as a software engineer.
+te: నేను సాఫ్ట్‌వేర్ ఇంజనీర్‌గా పని చేస్తున్నాను.
+
+en: I am looking for a job.
+te: నేను ఉద్యోగం కోసం చూస్తున్నాను.
+
+en: I have a meeting at 10 AM.
+te: నాకు ఉదయం 10 గంటలకు మీటింగ్ ఉంది.
+
+en: I am late for work.
+te: నేను పనికి ఆలస్యం అయ్యాను.
+
+en: Let's start the work.
+te: మనం పని ప్రారంభిద్దాం.
+
+en: The project is due tomorrow.
+te: ప్రాజెక్ట్ గడువు రేపు.
+
+en: It's a holiday tomorrow.
+te: రేపు సెలవు.
+
+en: Can you help me with this task?
+te: ఈ పనిలో నాకు సహాయం చేయగలరా?
+
+en: I finished my work.
+te: నేను నా పనిని పూర్తి చేశాను.
+
+en: It’s raining outside.
+te: బయట వర్షం పడుతోంది.
+
+en: The sun is shining brightly.
+te: సూర్యుడు ప్రకాశవంతంగా ప్రకాశిస్తున్నాడు.
+
+en: It's very hot today.
+te: ఈరోజు చాలా వేడిగా ఉంది.
+
+en: It's cold outside.
+te: బయట చల్లగా ఉంది.
+
+en: The weather is cloudy.
+te: వాతావరణం మేఘావృతమై ఉంది.
+
+en: What's the weather like tomorrow?
+te: రేపు వాతావరణం ఎలా ఉంటుంది?
+
+en: I need an umbrella.
+te: నాకు గొడుగు కావాలి.
+
+en: Let's go for a walk.
+te: మనం నడకకు వెళ్దాం.
+
+en: I love to travel.
+te: నాకు ప్రయాణం చేయడం ఇష్టం.
+
+en: Where have you traveled?
+te: మీరు ఎక్కడెక్కడ ప్రయాణించారు?
+
+en: I want to go to the beach.
+te: నేను బీచ్‌కి వెళ్లాలనుకుంటున్నాను.
+
+en: How far is it from here?
+te: ఇక్కడ నుండి ఎంత దూరం?
+
+en: Can you show me on the map?
+te: మీరు మ్యాప్‌లో చూపించగలరా?
+
+en: We need to book a hotel.
+te: మనం ఒక హోటల్ బుక్ చేసుకోవాలి.
+
+en: Is there a pharmacy nearby?
+te: దగ్గరలో ఫార్మసీ ఉందా?
+
+en: I am lost.
+te: నేను దారి తప్పాను.
+
+en: Can you give me directions?
+te: మీరు నాకు దారి చెప్పగలరా?
+
+en: Go straight and then turn left.
+te: నేరుగా వెళ్లి, ఆపై ఎడమవైపు తిరగండి.
+
+en: It's on your right.
+te: అది మీ కుడి వైపున ఉంది.
+
+en: Thank you for your help.
+te: మీ సహాయానికి ధన్యవాదాలు.
+
+en: You are welcome.
+te: మీకు స్వాగతం.
+
+en: Excuse me, can you repeat that?
+te: క్షమించండి, మీరు దాన్ని మళ్ళీ చెప్పగలరా?
+
+en: I don't speak Telugu very well.
+te: నేను తెలుగు అంత బాగా మాట్లాడలేను.
+
+en: Could you speak slower?
+te: మీరు కొంచెం నెమ్మదిగా మాట్లాడగలరా?
+
+en: What does this word mean?
+te: ఈ పదం అర్థం ఏమిటి?
+
+en: How do you say this in English?
+te: దీన్ని ఇంగ్లీషులో ఎలా అంటారు?
+
+en: I am learning to cook.
+te: నేను వంట నేర్చుకుంటున్నాను.
+
+en: What are your hobbies?
+te: మీ హాబీలు ఏమిటి?
+
+en: I enjoy painting.
+te: నాకు చిత్రలేఖనం అంటే ఇష్టం.
+
+en: He plays cricket very well.
+te: అతను క్రికెట్ చాలా బాగా ఆడతాడు.
+
+en: She loves to dance.
+te: ఆమెకు నాట్యం చేయడం ఇష్టం.
+
+en: Let's watch a comedy movie.
+te: మనం ఒక కామెడీ సినిమా చూద్దాం.
+
+en: Who is your favorite actor?
+te: మీకు ఇష్టమైన నటుడు ఎవరు?
+
+en: The movie was interesting.
+te: సినిమా ఆసక్తికరంగా ఉంది.
+
+en: I am reading a novel.
+te: నేను ఒక నవల చదువుతున్నాను.
+
+en: What kind of music do you like?
+te: మీకు ఎలాంటి సంగీతం ఇష్టం?
+
+en: I prefer classical music.
+te: నేను శాస్త్రీయ సంగీతాన్ని ఇష్టపడతాను.
+
+en: Can you turn up the volume?
+te: మీరు వాల్యూమ్ పెంచగలరా?
+
+en: Please turn down the volume.
+te: దయచేసి వాల్యూమ్ తగ్గించండి.
+
+en: What a beautiful place!
+te: ఎంత అందమైన ప్రదేశం!
+
+en: I am having a great time.
+te: నేను చాలా ఆనందంగా ఉన్నాను.
+
+en: It was nice meeting you.
+te: మిమ్మల్ని కలవడం ఆనందంగా ఉంది.
+
+en: See you later.
+te: తర్వాత కలుద్దాం.
+
+en: Take care.
+te: జాగ్రత్త.
+
+en: Good luck!
+te: అదృష్టం మీ వెంటే ఉండుగాక!
+
+en: Happy birthday!
+te: పుట్టినరోజు శుభాకాంక్షలు!
+
+en: Happy new year!
+te: నూతన సంవత్సర శుభాకాంక్షలు!
+
+en: Congratulations!
+te: అభినందనలు!
+
+en: I am proud of you.
+te: నిన్ను చూసి నేను గర్వపడుతున్నాను.
+
+en: Don't worry about it.
+te: దాని గురించి చింతించకండి.
+
+en: Everything will be fine.
+te: అంతా సర్దుకుంటుంది.
+
+en: I agree with you.
+te: నేను మీతో ఏకీభవిస్తున్నాను.
+
+en: I don't think so.
+te: నేను అలా అనుకోవడం లేదు.
+
+en: That's a good idea.
+te: అది మంచి ఆలోచన.
+
+en: It's not my fault.
+te: అది నా తప్పు కాదు.
+
+en: I am sorry for the mistake.
+te: పొరపాటుకు క్షమించండి.
+
+en: Please forgive me.
+te: దయచేసి నన్ను క్షమించండి.
+
+en: Can I ask you something?
+te: నేను మిమ్మల్ని ఒకటి అడగవచ్చా?
+
+en: What's happening here?
+te: ఇక్కడ ఏం జరుగుతోంది?
+
+en: I have no idea.
+te: నాకు ఏమీ తెలియదు.
+
+en: Let me check.
+te: నన్ను చూడనివ్వండి.
+
+en: It's time to go.
+te: వెళ్ళే సమయం అయింది.
+
+en: Are you ready?
+te: మీరు సిద్ధంగా ఉన్నారా?
+
+en: I'm almost ready.
+te: నేను దాదాపు సిద్ధంగా ఉన్నాను.
+
+en: Hurry up!
+te: త్వరగా!
+
+en: We are getting late.
+te: మనం ఆలస్యం అవుతున్నాము.
+
+en: Wait for me.
+te: నా కోసం ఆగు.
+
+en: I'll be right back.
+te: నేను ఇప్పుడే తిరిగి వస్తాను.
+
+en: Can you do me a favor?
+te: మీరు నాకు ఒక సహాయం చేయగలరా?
+
+en: Of course.
+te: తప్పకుండా.
+
+en: I need to buy groceries.
+te: నేను కిరాణా సామాను కొనాలి.
+
+en: What should we cook for dinner?
+te: మనం రాత్రి భోజనానికి ఏమి వండాలి?
+
+en: Let's order food from outside.
+te: మనం బయట నుండి ఆహారం ఆర్డర్ చేద్దాం.
+
+en: I'm a vegetarian.
+te: నేను శాకాహారిని.
+
+en: Is this spicy?
+te: ఇది కారంగా ఉందా?
+
+en: I want it less spicy.
+te: నాకు కొంచెం తక్కువ కారం కావాలి.
+
+en: The food is too salty.
+te: ఆహారంలో ఉప్పు ఎక్కువగా ఉంది.
+
+en: Can I have some water?
+te: నాకు కొన్ని నీళ్ళు ఇస్తారా?
+
+en: I am full.
+te: నా కడుపు నిండింది.
+
+en: Let's clean the house.
+te: మనం ఇల్లు శుభ్రం చేద్దాం.
+
+en: Where is the dustbin?
+te: చెత్తకుండీ ఎక్కడ ఉంది?
+
+en: I need to do laundry.
+te: నేను బట్టలు ఉతకాలి.
+
+en: The power went out.
+te: కరెంట్ పోయింది.
+
+en: The internet is not working.
+te: ఇంటర్నెట్ పనిచేయడం లేదు.
+
+en: I need to charge my phone.
+te: నేను నా ఫోన్‌కు ఛార్జింగ్ పెట్టాలి.
+
+en: What is your favorite color?
+te: మీకు ఇష్టమైన రంగు ఏమిటి?
+
+en: My favorite color is blue.
+te: నాకు ఇష్టమైన రంగు నీలం.
+
+en: Who is that person?
+te: ఆ వ్యక్తి ఎవరు?
+
+en: He is my brother.
+te: అతను నా సోదరుడు.
+
+en: She is my mother.
+te: ఆమె నా తల్లి.
+
+en: How old is your sister?
+te: మీ సోదరి వయస్సు ఎంత?
+
+en: Do you have any pets?
+te: మీకు పెంపుడు జంతువులు ఉన్నాయా?
+
+en: I have a dog.
+te: నాకు ఒక కుక్క ఉంది.
+
+en: What is its name?
+te: దాని పేరు ఏమిటి?
+
+en: It's very playful.
+te: అది చాలా ఉల్లాసంగా ఉంటుంది.
+
+en: I am afraid of dogs.
+te: నాకు కుక్కలంటే భయం.
+
+en: The train is on time.
+te: రైలు సరైన సమయానికి ఉంది.
+
+en: When will the bus arrive?
+te: బస్సు ఎప్పుడు వస్తుంది?
+
+en: I missed my flight.
+te: నేను నా విమానాన్ని కోల్పోయాను.
+
+en: Where is the baggage claim?
+te: బ్యాగేజ్ క్లెయిమ్ ఎక్కడ ఉంది?
+
+en: Have a safe journey.
+te: మీ ప్రయాణం సురక్షితంగా జరగాలి.
+
+en: I love this city.
+te: నాకు ఈ నగరం అంటే ఇష్టం.
+
+en: The people here are very friendly.
+te: ఇక్కడి ప్రజలు చాలా స్నేహపూర్వకంగా ఉంటారు.
+
+en: I want to learn more about this culture.
+te: నేను ఈ సంస్కృతి గురించి మరింత తెలుసుకోవాలనుకుంటున్నాను.
+
+en: This is a historical place.
+te: ఇది ఒక చారిత్రక ప్రదేశం.
+
+en: The architecture is amazing.
+te: వాస్తుశిల్పం అద్భుతంగా ఉంది.
+
+en: Can we take a picture here?
+te: మనం ఇక్కడ ఒక ఫోటో తీసుకోవచ్చా?
+
+en: Smile for the camera.
+te: కెమెరా వైపు చూసి నవ్వండి.
+
+en: What is your plan for the weekend?
+te: వారాంతానికి మీ ప్రణాళిక ఏమిటి?
+
+en: I'm going to a party.
+te: నేను ఒక పార్టీకి వెళ్తున్నాను.
+
+en: Do you want to join us?
+te: మీరు మాతో చేరాలనుకుంటున్నారా?
+
+en: That sounds fun.
+te: అది వినడానికి సరదాగా ఉంది.
+
+en: I'm busy this weekend.
+te: ఈ వారాంతంలో నేను బిజీగా ఉన్నాను.
+
+en: Maybe next time.
+te: బహుశా మరోసారి.
+
+en: What are you studying?
+te: నువ్వు ఏమి చదువుతున్నావు?
+
+en: I am in my final year of college.
+te: నేను కాలేజీ చివరి సంవత్సరంలో ఉన్నాను.
+
+en: My exams are approaching.
+te: నా పరీక్షలు దగ్గర పడుతున్నాయి.
+
+en: I need to study hard.
+te: నేను బాగా చదవాలి.
+
+en: Education is very important.
+te: విద్య చాలా ముఖ్యం.
+
+en: I want to be successful in life.
+te: నేను జీవితంలో విజయవంతం కావాలనుకుంటున్నాను.
+
+en: Believe in yourself.
+te: నిన్ను నువ్వు నమ్ము.
+
+en: Never give up.
+te: ఎప్పుడూ వదిలిపెట్టవద్దు.
+
+en: Hard work pays off.
+te: కష్టానికి ప్రతిఫలం ఉంటుంది.
+
+en: What are your dreams?
+te: మీ కలలు ఏమిటి?
+
+en: I dream of a better world.
+te: నేను ఒక మంచి ప్రపంచం గురించి కలలు కంటున్నాను.
+
+en: Let's make a difference.
+te: మనం మార్పు తీసుకువద్దాం.
+
+en: Can you lend me some money?
+te: మీరు నాకు కొంత డబ్బు అప్పుగా ఇవ్వగలరా?
+
+en: I will return it soon.
+te: నేను త్వరలో తిరిగి ఇస్తాను.
+
+en: Thank you for everything.
+te: అన్నింటికీ ధన్యవాదాలు.
+
+en: I will never forget your kindness.
+te: మీ దయను నేను ఎప్పటికీ మరచిపోలేను.
+
+en: It was a pleasure to help.
+te: సహాయం చేయడం ఆనందంగా ఉంది.
+
+en: The book is on the table.
+te: పుస్తకం బల్ల మీద ఉంది.
+
+en: The keys are in the drawer.
+te: తాళాలు డ్రాయర్‌లో ఉన్నాయి.
+
+en: Please switch on the fan.
+te: దయచేసి ఫ్యాన్ ఆన్ చేయండి.
+
+en: Please switch off the lights.
+te: దయచేసి లైట్లు ఆఫ్ చేయండి.
+
+en: The door is locked.
+te: తలుపు లాక్ చేయబడింది.
+
+en: I forgot my password.
+te: నేను నా పాస్‌వర్డ్ మర్చిపోయాను.
+
+en: Can you please open the window?
+te: దయచేసి కిటికీ తెరవగలరా?
+
+en: It's getting dark outside.
+te: బయట చీకటి పడుతోంది.
+
+en: Let's go home.
+te: మనం ఇంటికి వెళ్దాం.
+
+en: I am tired of waiting.
+te: నేను వేచి ఉండి అలసిపోయాను.
+
+en: This is not fair.
+te: ఇది న్యాయం కాదు.
+
+en: Life is beautiful.
+te: జీవితం అందమైనది.
+
+en: Cherish every moment.
+te: ప్రతి క్షణాన్ని ఆస్వాదించండి.
+
+en: What's the matter?
+te: విషయం ఏమిటి?
+
+en: Are you okay?
+te: మీరు బాగానే ఉన్నారా?
+
+en: I'm just a little stressed.
+te: నేను కొంచెం ఒత్తిడికి గురయ్యాను.
+
+en: You need to relax.
+te: మీరు విశ్రాంతి తీసుకోవాలి.
+
+en: Take a deep breath.
+te: లోతైన శ్వాస తీసుకోండి.
+
+en: I'm here for you.
+te: నేను మీ కోసం ఇక్కడ ఉన్నాను.
+
+en: Don't hesitate to ask for help.
+te: సహాయం అడగడానికి సంకోచించకండి.
+
+en: A friend in need is a friend indeed.
+te: అవసరంలో ఆదుకునేవాడే నిజమైన స్నేహితుడు.
+
+en: I trust you completely.
+te: నేను మిమ్మల్ని పూర్తిగా నమ్ముతాను.
+
+en: Honesty is the best policy.
+te: నిజాయితీ ఉత్తమ విధానం.
+
+en: Actions speak louder than words.
+te: మాటల కన్నా చేతలు గొప్పవి.
